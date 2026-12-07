@@ -1,0 +1,28 @@
+{
+  "name": "caliber-storefront",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Caliber — a multi-category dark-theme e-commerce storefront (PC games, PC hardware, sports equipment, home appliances) built with Next.js App Router.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint"
+  },
+  "dependencies": {
+    "lucide-react": "^1.35.0",
+    "next": "^16.3.3",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.5.4",
+    "eslint": "9.39.5",
+    "eslint-config-next": "^16.3.3",
+    "postcss": "^8.5.26",
+    "tailwindcss": "^3.4.19"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}
